@@ -18,7 +18,8 @@ The letter counts follow the conventions used in this tool; inventory convention
 
 ## Features
 
-- One tab per script, plus a **Compare** view grouping approximate sounds across the six interactive comparison tabs; Armenian handwriting has a dedicated reference page.
+- One tab per script, plus a **Sound chart** grouping approximate sounds across six writing systems; Armenian handwriting has a dedicated reference page.
+- **[Learn by comparison](comparative-learning/)** highlights new letters, different readings and spelling conventions relative to a familiar orthography.
 - Search by letter, romanization, letter name, sound, Persian cue, or sample word.
 - Filter by vowels, consonants, and tricky characters.
 - Switch between **cards** and **compact tables**.
